@@ -4,7 +4,7 @@ export const site = {
   // The search result: the apps' names first, since that is what people search for
   title: 'SWTOR on Mac & SWGL on Mac: Star Wars games on Apple Silicon',
   description:
-    'SWTOR on Mac speeds up the official Star Wars: The Old Republic Mac app on Apple Silicon. SWGL on Mac plays Star Wars Galaxies on SWG Legends. Both are free.',
+    'SWTOR on Mac accelerates the official Star Wars: The Old Republic Mac app on Apple Silicon. SWGL on Mac runs Star Wars Galaxies on SWG Legends. Both are free and open source.',
   author: 'Pharaphobia',
 };
 
