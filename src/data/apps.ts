@@ -40,7 +40,7 @@ export const apps: Record<AppId, App> = {
     game: 'Star Wars: The Old Republic',
     tagline: 'Faster Metal graphics and a newer Wine engine for the official Star Wars: The Old Republic Mac app.',
     description:
-      'The official SWTOR Mac app runs through OpenGL on an older Wine. SWTOR on Mac replaces both with d9mt for direct Metal rendering and CrossOver 26.3 with Wine 11, plus an experimental DirectX 12 option on macOS 26.4 and later.',
+      'The official SWTOR Mac app runs through OpenGL on an older Wine. SWTOR on Mac replaces both with d9mt for direct Metal rendering and CrossOver\u00A026.3 with Wine\u00A011, plus an experimental DirectX\u00A012 option on macOS\u00A026.4 and later.',
     kicker: 'Star Wars: The Old Republic · official Mac app, accelerated',
     screenshot: {
       light: swtorShot,
@@ -57,7 +57,7 @@ export const apps: Record<AppId, App> = {
       { label: 'Disk', value: 'About 2 GB free' },
     ],
     features: [
-      { title: 'DirectX 9 → Metal', text: 'd9mt replaces the official OpenGL path and renders DirectX 9 straight to Metal, with experimental DirectX 12 in Settings.' },
+      { title: 'DirectX 9 → Metal', text: 'd9mt replaces the official OpenGL path and renders DirectX\u00A09 straight to Metal, with experimental DirectX\u00A012 in Settings.' },
       { title: 'macOS Game Mode', text: 'Prioritizes the game on CPU and GPU in full screen and lowers Bluetooth controller and audio latency.' },
       { title: 'Retina rendering', text: "Renders at your display's native resolution instead of upscaling a lower-resolution image." },
       { title: 'Updates itself', text: 'Installs app updates in one click. After a launcher update, opening SWTOR on Mac re-applies the hook automatically.' },
@@ -95,7 +95,7 @@ export const apps: Record<AppId, App> = {
       { label: 'Disk', value: 'About 10 GB free for the game' },
     ],
     features: [
-      { title: 'DirectX 9 → Metal', text: 'd9mt translates DirectX 9 straight to Metal on Apple Silicon.' },
+      { title: 'DirectX 9 → Metal', text: 'd9mt translates DirectX\u00A09 straight to Metal on Apple Silicon.' },
       { title: 'macOS Game Mode', text: 'Prioritizes the game on CPU and GPU in full screen and lowers Bluetooth controller and audio latency.' },
       { title: 'Retina rendering', text: "Renders at your display's native resolution instead of upscaling a lower-resolution image." },
       { title: 'Updates itself', text: 'Checks daily and updates only when you click Install, never interrupting a game.' },

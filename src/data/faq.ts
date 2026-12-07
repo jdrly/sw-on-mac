@@ -30,14 +30,14 @@ export const faq: Faq[] = [
   },
   {
     q: 'Does it work on Intel Macs?',
-    a: ['No. Both apps require an Apple Silicon Mac, M1 or later, running macOS 26 or later.'],
+    a: ['No. Both apps require an Apple Silicon Mac, M1 or later, running macOS&nbsp;26 or later.'],
     tag: { text: 'No · Apple Silicon only', tone: 'neutral' },
   },
   {
     q: 'What about macOS 28?',
     a: [
-      'SWGL on Mac runs the game through Intel Wine, which depends on Rosetta. Starting with macOS 28, Apple restricts Rosetta to select older titles. A macOS 28 update is planned in <a href="https://github.com/jdrly/swgl-on-mac/issues/20">issue #20</a>, so hold off on upgrading a Mac you play on until it ships.',
-      "SWTOR on Mac also relies on Rosetta, just like Broadsword's official Mac app. It's too early to say how either will behave on macOS 28.",
+      'SWGL on Mac runs the game through Intel Wine, which depends on Rosetta. Starting with macOS&nbsp;28, Apple restricts Rosetta to select older titles. A macOS&nbsp;28 update is planned in <a href="https://github.com/jdrly/swgl-on-mac/issues/20">issue #20</a>, so hold off on upgrading a Mac you play on until it ships.',
+      "SWTOR on Mac also relies on Rosetta, just like Broadsword's official Mac app. It's too early to say how either will behave on macOS&nbsp;28.",
     ],
     tag: { text: "Hold · don't upgrade yet", tone: 'warning' },
     ref: { text: 'Tracked in swgl-on-mac #20', href: 'https://github.com/jdrly/swgl-on-mac/issues/20', status: 'Planned' },
