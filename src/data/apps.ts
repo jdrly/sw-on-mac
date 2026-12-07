@@ -57,7 +57,7 @@ export const apps: Record<AppId, App> = {
       { label: 'Disk', value: 'About 2 GB free' },
     ],
     features: [
-      { title: 'Direct3D 9 → Metal', text: 'd9mt replaces the official OpenGL path and renders Direct3D 9 straight to Metal, with experimental DirectX 12 in Settings.' },
+      { title: 'DirectX 9 → Metal', text: 'd9mt replaces the official OpenGL path and renders DirectX 9 straight to Metal, with experimental DirectX 12 in Settings.' },
       { title: 'macOS Game Mode', text: 'Prioritizes the game on CPU and GPU in full screen and lowers Bluetooth controller and audio latency.' },
       { title: 'Retina rendering', text: "Renders at your display's native resolution instead of upscaling a lower-resolution image." },
       { title: 'Updates itself', text: 'Installs app updates in one click. After a launcher update, opening SWTOR on Mac re-applies the hook automatically.' },
@@ -95,7 +95,7 @@ export const apps: Record<AppId, App> = {
       { label: 'Disk', value: 'About 10 GB free for the game' },
     ],
     features: [
-      { title: 'Direct3D 9 → Metal', text: 'd9mt translates Direct3D 9 straight to Metal on Apple Silicon.' },
+      { title: 'DirectX 9 → Metal', text: 'd9mt translates DirectX 9 straight to Metal on Apple Silicon.' },
       { title: 'macOS Game Mode', text: 'Prioritizes the game on CPU and GPU in full screen and lowers Bluetooth controller and audio latency.' },
       { title: 'Retina rendering', text: "Renders at your display's native resolution instead of upscaling a lower-resolution image." },
       { title: 'Updates itself', text: 'Checks daily and updates only when you click Install, never interrupting a game.' },
